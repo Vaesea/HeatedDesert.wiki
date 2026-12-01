@@ -1,4 +1,4 @@
-All levels must share a motif, for the prologue, it's the SuperTux Theme, for the desert, it's "Deserted Land", but as the player gets closer to the Ghost Desert, there should be another motif introduced, that being Somcos' Intimidation, while the previous one fades.
+All levels must share a motif, for the prologue, it's the SuperTux Theme, for the desert, it's "Deserted Land", but as the player gets closer to the Ghost Desert, there should be another motif introduced, that being Peaceful Melody, while the previous one fades.
 
 There are 24 songs in total.
 
