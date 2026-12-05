@@ -1,3 +1,5 @@
+This page is the latest story and other things will be updated.
+
 # Beginning
 1. Tux finds out Penny has been captured again
 2. Tux goes to the desert
