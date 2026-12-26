@@ -6,7 +6,7 @@
 - **Large Desert Snail**: Snail reskin, larger version of Desert Snail
 - **Desert Stalactite**: Rock Stalactite reskin, falls from the desert ceilings
 - **Coconut**: Rock Stalactite reskin, falls from palm trees, basically same as the coconut in the Tropical Paradise plan but without the crab
-- **Desert Vulture**: Flying Snowball reskin
+- **Tarantula Hawk**: Flying Snowball reskin
 - **Totem**: From SuperTux already
 
 # Cave
@@ -27,7 +27,4 @@
 
 # Pyramid
 - **Livefire**: From SuperTux already
-- **Amalgamation**: Snowball / Bumpkin reskin. This thing is many Sand Monsters in one Sand Monster
-- **Ropav**: Flame reskin. Very inspired by the "Vapor" "enemy" in Mother 3 that uses an unused background, so it's name is Vapor backwards.
-- **Somcos Spawn**: Ghoul reskin. You can't grasp the true form of Somcos Spawn!
-- **Sighteye**: Mrs Snowball / Pumpkin reskin. It's also a Somcos Spawn, but a more comprehensible one. Inspired by the Starmen from Earthbound.
+A lot of other enemies will appear here too from the other desert levels
